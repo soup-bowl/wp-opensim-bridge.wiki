@@ -1,0 +1,1 @@
+"You know what they say: give a man a fish, he'll stink up a whole town. Give him a fishing rod and he'll poke his eye out."
